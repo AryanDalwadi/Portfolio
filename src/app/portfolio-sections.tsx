@@ -145,7 +145,7 @@ export function HeroSection() {
             />
             <HeroStat
               icon="globe"
-              title="3 Years of Experience"
+              title="3.5+ Years of Experience"
               text="Enterprise delivery across SaaS CRM, logistics, billing, healthcare, fintech, and event-driven booking platforms."
             />
           </div>

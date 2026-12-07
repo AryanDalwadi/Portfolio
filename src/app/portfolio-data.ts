@@ -20,15 +20,15 @@ export const profile: Profile = {
   title: "Full Stack Developer",
   subtitle: "React.js | Node.js | TypeScript | PostgreSQL",
   summary:
-    "Full Stack Developer with 3 years of experience building enterprise-grade web applications using React.js, TypeScript, Node.js, Express.js, and MSSQL. Delivered 80+ RESTful API modules across SaaS CRM, logistics, healthcare, and fintech platforms, with measurable gains in API response time (~30%) and query execution (~40%). Built an event-driven microservices platform using Kafka, PostgreSQL, Redis, and Docker, with Razorpay payment integration and a transactional outbox pattern. Experienced in multi-tenant architecture, JWT/RBAC security, Redux Toolkit, AWS S3, and Agile/Scrum delivery on Azure DevOps. Proficient in AI-assisted development with Cursor, Google Antigravity, and ChatGPT for code generation, debugging, refactoring, and productivity.",
+    "Full Stack Developer with 3.5+ years of experience building scalable, secure, and enterprise-grade web applications using React.js, TypeScript, Node.js, Express.js, and SQL databases. Developed 80+ RESTful API modules across SaaS CRM, logistics, healthcare, billing, and fintech platforms, achieving approximately 20% faster API response times and 30% reduction in critical database query execution time. Experienced in designing event-driven microservices using Apache Kafka, PostgreSQL, Redis, Docker, and Razorpay, with expertise in transactional outbox patterns, idempotent processing, and distributed system reliability. Skilled in multi-tenant architecture, JWT/RBAC security, Redux Toolkit, AWS S3, CI/CD, and Azure DevOps. Passionate about backend engineering, application performance optimization, scalable architecture, and AI-assisted development using Cursor, Google Antigravity, and ChatGPT.",
   summaryShort:
-    "I am Aryan Dalwadi, a Full Stack Developer with 3 years of experience building enterprise applications with React.js, TypeScript, Node.js, and PostgreSQL. I also ship event-driven microservices and use AI-assisted development to move faster.",
+    "I am Aryan Dalwadi, a Full Stack Developer with 3.5+ years of experience building scalable, secure, and enterprise-grade applications with React.js, TypeScript, Node.js, and SQL databases.",
   location: "Ahmedabad, India",
   phone: "+91 9558046979",
   email: "aryandalwadi@gmail.com",
   github: "https://github.com/AryanDalwadi",
   linkedin: "https://www.linkedin.com/in/aryan-dalwadi/",
-  experience: "3 years",
+  experience: "3.5+ years",
   photo: "/profile/aryan-dalwadi.png",
 };
 
@@ -254,7 +254,7 @@ export const projects = [
       "Responsive React.js enterprise interfaces with Redux Toolkit and Material UI",
       "Real Estate, Billing, CMS, Admin, HRMS, and module-wise workflows",
       "80+ REST API modules with validation and standardized responses",
-      "~30% lower API latency and ~40% faster critical SQL queries",
+      "~20% faster API responses and ~30% faster critical SQL queries",
       "JWT/AES authentication, RBAC, and secure role-scoped access",
     ],
   },
@@ -427,7 +427,7 @@ export const experience = [
       "Engineered and scaled a multi-tenant SaaS CRM platform (CRM Emperor) supporting Real Estate, Billing, CMS, and Admin modules for multiple clients using isolated tenant databases with secure tenant-level data isolation.",
       "Designed, developed, and optimized 80+ RESTful API modules using Node.js and Express, with request validation, structured error handling, standardized responses, and scalable API workflows.",
       "Designed and implemented JWT/AES authentication, CORS, Helmet.js, XSS prevention, and RBAC-based authorization for secure, role-scoped access across modules and API endpoints.",
-      "Improved MSSQL queries, backend workflows, and React.js components, reducing API response time by ~30% and critical query execution time by ~40%.",
+      "Improved MSSQL queries, backend workflows, and React.js components, reducing API response time by ~20% and critical query execution time by ~30%.",
       "Implemented unit tests with Jest for Node.js services and Jest with React Testing Library for React components.",
       "Managed Git-based development on Azure DevOps, including branching, pull requests, code reviews, and merging, and took part in Agile/Scrum ceremonies with QA and development teams.",
       "Used Cursor, Google Antigravity, and ChatGPT to generate and refactor code, troubleshoot issues, and speed up delivery through structured prompt engineering.",
@@ -435,7 +435,7 @@ export const experience = [
     details:
       "Project experience across SaaS CRM, logistics and delivery, billing and inventory, healthcare, document management, and loan processing platforms using React.js, TypeScript, Node.js, Express.js, MSSQL, Redis, Firebase, AWS S3, Google Drive, and third-party APIs.",
     impact:
-      "Delivered 80+ REST API modules, ~30% faster APIs, ~40% faster critical SQL queries, multi-tenant SaaS CRM workflows, secure JWT/RBAC access, hybrid Google Drive document management, and unit tests with Jest and React Testing Library.",
+      "Delivered 80+ REST API modules, ~20% faster APIs, ~30% faster critical SQL queries, multi-tenant SaaS CRM workflows, secure JWT/RBAC access, hybrid Google Drive document management, and unit tests with Jest and React Testing Library.",
     technologies:
       "React.js, Redux Toolkit, TypeScript, Node.js, Express.js, GraphQL, MSSQL, PostgreSQL, Jest, React Testing Library, Redis, Firebase, AWS S3, Docker, Azure DevOps, Git",
     projects: [
